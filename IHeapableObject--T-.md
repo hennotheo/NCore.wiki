@@ -1,4 +1,4 @@
-# IHeapableObject<T>
+# IHeapableObject <T>
 
 ## Definition
 
